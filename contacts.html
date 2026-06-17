@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БЕГЕР | Контакты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <i class="fas fa-dumbbell logo"></i>
+                <span class="logo-text">БЕГЕР</span>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Каталог</a>
+            <a href="delivery.html" class="nav-link">Доставка</a>
+            <a href="contacts.html" class="nav-link active">Контакты</a>
+            <a href="privacy.html" class="nav-link">Политика</a>
+        </nav>
+        <div class="header-actions">
+            <span id="user-info" class="user-info"></span>
+            <a href="cart.html" id="cart-link" style="display: none;">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+            <a href="login.html" id="auth-link">Вход</a>
+            <a href="admin.html" id="admin-link" style="display: none;">Админка</a>
+            <a href="#" id="logout-link" style="display: none;">Выйти</a>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <div class="page-content">
+            <h1>Контакты</h1>
+            
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Телефон</h3>
+                        <p><a href="tel:+74951234567">8 (913) 917-14-40</a></p>
+                        <p><a href="tel:+78001234567">8 (800) 123-45-67</a> (бесплатно по России)</p>
+                        <p>Режим работы: Пн-Вс 10:00-19:00</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p><a href="mailto:admin@beger.ru">admin@beger.ru</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>Мессенджеры</h3>
+                        <p><a href="https://te.me/74951234567">MAX: 8 (383) 235-91-78</a></p>
+                        <p><a href="tg://resolve?domain=beger_fitness">Telegram: @beger_fitness</a></p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>График работы</h3>
+                        <p>Понедельник - Воскресенье: 10:00 - 19:00</p>
+                        <p>Без выходных</p>
+                        <p>Онлайн-заказы принимаются 24/7</p>
+                    </div>
+                </div>
+                
+                <div class="feedback-form-container">
+                    <h2><i class="fas fa-paper-plane"></i> Напишите нам</h2>
+                    <form id="feedback-form" class="feedback-form">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="tel" placeholder="Телефон">
+                        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                        <button type="submit" class="button">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="address-block">
+                <h2><i class="fas fa-map-marker-alt"></i> Как нас найти</h2>
+                <div class="address-details">
+                    <p><strong>Адрес:</strong> 630001, Новосибирская область, город Новосибирск, ул.Владимировская,26/1 оф.401</p>
+                    <p><strong>Как проехать:</strong> Сначала выйдите на ближайшей станции метро к центру города. Оттуда вам нужно сесть на автобус номер 5, который идет в сторону делового центра. Едьте до остановки "Центральная площадь", после чего поверните направо и пройдите пешком около 500 метров по улице Ленина. На пересечении с улицей Пушкина поверните налево и продолжайте идти до здания с вывеской компании "Бегер". Если вы предпочитаете автомобиль, то выезжайте на главную дорогу и следуйте указателям на центр города, затем найдите въезд на парковку рядом с офисом компании. Не забудьте проверить актуальные маршруты и время работы компании, чтобы избежать неудобств.</p>
+                    <p><strong>Парковка:</strong> Бесплатная парковка для клиентов на территории магазина</p>
+                </div>
+                 
+                <div style="width: 100%; height: 400px; border-radius: 20px; overflow: hidden; margin-top: 20px; border: 1px solid #e8d8d8;">
+                <iframe 
+                    src="https://yandex.ru/map-widget/v1/?ll=82.882808%2C55.043897&z=17&pt=82.882808,55.043897" 
+                    width="100%" 
+                    height="400" 
+                    frameborder="0"
+                    allowfullscreen="true"
+                    style="border: none;">
+                </iframe>
+            </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <span>БЕГЕР</span>
+                </div>
+                <p>Профессиональное фитнес оборудование для истинных спортсменов</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Каталог</a></li>
+                    <li><a href="delivery.html">Доставка и оплата</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="privacy.html">Политика конфиденциальности</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> <a href="tel:8 (383) 235-91-78">8 (383) 235-91-78</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@beger-fitness.ru">admin@beger.ru</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i>город Новосибирск, ул.Владимировская,26/1 оф.401</li>
+                    <li><i class="fas fa-clock"></i> Пн-Вс: 10:00 - 19:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Бегер. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
