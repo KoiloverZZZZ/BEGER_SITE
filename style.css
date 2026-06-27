@@ -14,7 +14,6 @@ body {
 }
 
 
-/* ========== HEADER ========== */
 header {
     background: rgba(45, 20, 25, 0.95);
     backdrop-filter: blur(12px);
@@ -67,7 +66,6 @@ header {
     margin: 0;
 }
 
-/* ========== НАВИГАЦИЯ В ШАПКЕ ========== */
 .main-nav {
     display: flex;
     gap: 30px;
@@ -155,7 +153,6 @@ header {
     justify-content: center;
 }
 
-/* ========== FOOTER ========== */
 footer {
     background: rgba(45, 20, 25, 0.95);
     backdrop-filter: blur(10px);
@@ -280,7 +277,6 @@ footer {
     margin: 5px 0;
 }
 
-/* ========== ФИЛЬТРЫ ========== */
 .filters-section {
     max-width: 1400px;
     margin: 20px auto 0;
@@ -363,7 +359,6 @@ footer {
     transform: translateY(-2px);
 }
 
-/* ========== КАТАЛОГ ========== */
 .catalog {
     padding: 20px 20px 40px;
     position: relative;
@@ -465,7 +460,6 @@ footer {
     background: #4a2028;
 }
 
-/* ========== КОРЗИНА (САЙДБАР) ========== */
 .cart-sidebar {
     position: fixed;
     top: 0;
@@ -878,7 +872,6 @@ input::placeholder {
     border-color: #8b3a3a;
 }
 
-/* ========== АДМИН ПАНЕЛЬ ========== */
 .admin-container {
     margin: 30px 20px 60px 20px;
     padding: 40px;
@@ -1019,7 +1012,6 @@ input::placeholder {
     transform: translateY(-1px);
 }
 
-/* ========== МОДАЛЬНЫЕ ОКНА ========== */
 .modal {
     display: none;
     position: fixed;
@@ -1066,7 +1058,6 @@ input::placeholder {
     color: #8b3a3a;
 }
 
-/* ========== СТРАНИЦЫ ========== */
 .page-container {
     min-height: 70vh;
     padding: 60px 40px;
@@ -1280,7 +1271,6 @@ input::placeholder {
     color: #8b3a3a;
 }
 
-/* ========== АНИМАЦИИ ========== */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -1296,7 +1286,6 @@ input::placeholder {
     animation: fadeInUp 0.5s ease forwards;
 }
 
-/* ========== АДАПТИВНОСТЬ ========== */
 @media (max-width: 768px) {
     header {
         padding: 12px 20px;
@@ -1471,7 +1460,6 @@ input::placeholder {
     }
 }
 
-/* Стили для категорий */
 .category-badge {
     position: absolute;
     top: 15px;
@@ -1517,7 +1505,6 @@ input::placeholder {
     }
 }
 
-/* Стили для категорий */
 .category-badge {
     position: absolute;
     top: 15px;
@@ -1563,7 +1550,6 @@ input::placeholder {
     }
 }
 
-/* Модальное окно для авторизации */
 .auth-modal {
     position: fixed;
     top: 0;

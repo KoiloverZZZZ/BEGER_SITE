@@ -1,5 +1,4 @@
 <?php
-// api/auth.php
 require_once '../config/database.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
@@ -8,7 +7,6 @@ if ($method === 'POST') {
     $data = json_decode(file_get_contents('php://input'), true);
     
     if (isset($data['action'])) {
-        // Логин
         if ($data['action'] === 'login') {
             $stmt = $pdo->prepare("SELECT id, login, name, role FROM users WHERE login = ? AND password = MD5(?)");
             $stmt->execute([$data['login'], $data['password']]);
@@ -20,7 +18,6 @@ if ($method === 'POST') {
                 echo json_encode(['success' => false, 'error' => 'Неверный логин или пароль']);
             }
         }
-        // Регистрация
         elseif ($data['action'] === 'register') {
             $stmt = $pdo->prepare("SELECT id FROM users WHERE login = ?");
             $stmt->execute([$data['login']]);

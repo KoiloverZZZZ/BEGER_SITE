@@ -77,7 +77,6 @@ export async function getAllUsers() {
 }
 
 export async function addUser(userData) {
-    // Проверка формата логина
     const loginError = validateLoginFormat(userData.login);
     if (loginError) {
         return { success: false, error: loginError };

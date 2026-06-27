@@ -275,7 +275,6 @@ function initializeModals() {
         });
     }
     
-    // Переключение полей в зависимости от категории
     const categorySelect = document.getElementById('product-category');
     if (categorySelect) {
         categorySelect.addEventListener('change', toggleCategoryFields);
@@ -425,7 +424,6 @@ function openProductModal(productId = null) {
         previewContainer.innerHTML = '';
     }
     
-    // Скрываем все категорийные поля
     document.querySelectorAll('.category-fields').forEach(div => {
         div.style.display = 'none';
     });
@@ -444,10 +442,8 @@ function openProductModal(productId = null) {
                 document.getElementById('product-material').value = product.material || '';
                 document.getElementById('product-manufacturer').value = product.manufacturer || 'BEGER Fitness';
                 
-                // Показываем поля для выбранной категории
                 toggleCategoryFields();
                 
-                // Заполняем поля в зависимости от категории
                 if (product.category === 'treadmills') {
                     document.getElementById('product-max_speed').value = product.max_speed || '';
                     document.getElementById('product-motor_power').value = product.motor_power || '';
@@ -547,7 +543,6 @@ async function saveProduct() {
     const material = document.getElementById('product-material').value;
     const manufacturer = document.getElementById('product-manufacturer').value;
     
-    // Общие поля для всех категорий
     let productData = {
         name,
         description,
@@ -557,7 +552,6 @@ async function saveProduct() {
         material,
         manufacturer    };
     
-    // Добавляем поля в зависимости от категории
     if (category === 'treadmills') {
         productData.max_speed = document.getElementById('product-max_speed').value;
         productData.motor_power = document.getElementById('product-motor_power').value;

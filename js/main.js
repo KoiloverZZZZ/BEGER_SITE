@@ -1,4 +1,3 @@
-// js/main.js
 import { renderProductList, loadProducts, renderProductCard } from './products.js';
 import { loginUser, registerUser, logoutUser, getCurrentUser, isAdmin } from './auth.js';
 import { validateForm } from './validation.js';
@@ -144,7 +143,6 @@ document.addEventListener('DOMContentLoaded', async function() {
     }
 });
 
-// Функция для показа сообщения о необходимости авторизации
 function showAuthRequiredMessage() {
     const modal = document.createElement('div');
     modal.className = 'auth-modal';
@@ -164,7 +162,6 @@ function showAuthRequiredMessage() {
     `;
     document.body.appendChild(modal);
     
-    // Закрытие по клику вне окна
     modal.addEventListener('click', function(e) {
         if (e.target === modal) {
             modal.remove();

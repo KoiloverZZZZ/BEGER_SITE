@@ -1,5 +1,4 @@
 <?php
-// api/orders.php
 require_once '../config/database.php';
 
 $method = $_SERVER['REQUEST_METHOD'];

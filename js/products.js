@@ -85,7 +85,7 @@ export function renderProductDetails(product) {
             <li><strong><i class="fas fa-tv"></i> Дисплей:</strong> ${product.display || '—'}</li>
             <li><strong><i class="fas fa-chart-line"></i> Уровней нагрузки:</strong> ${product.steps_count || '—'}</li>
         `;
-    } else if (product.category === 'other') {
+    } else if (product.category === 'weights') {
         specsHtml = `
             <li><strong><i class="fas fa-ruler"></i> Длина грифа:</strong> ${product.bar_length || '—'}</li>
             <li><strong><i class="fas fa-circle"></i> Диаметр грифа:</strong> ${product.bar_diameter || '—'}</li>
